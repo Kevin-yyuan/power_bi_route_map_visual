@@ -81,5 +81,13 @@
                 }
             }
         }
-    }
+    },
+    "privileges": [
+        {
+            "name": "WebAccess",
+            "allowedUris": [
+                "https://*.tile.openstreetmap.org"
+            ]
+        }
+    ]
 }

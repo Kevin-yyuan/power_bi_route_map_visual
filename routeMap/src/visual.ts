@@ -27,7 +27,7 @@
 
 import * as d3 from "d3";
 import * as L from 'leaflet';
-import { Visual } from "./visual";
+
 
 import powerbi from "powerbi-visuals-api";
 import VisualConstructorOptions = powerbi.extensibility.visual.VisualConstructorOptions;
@@ -37,7 +37,7 @@ import IVisual = powerbi.extensibility.visual.IVisual;
 import "./../style/visual.less";
 
 
-export class RouteMap implements IVisual {
+export class Visual implements IVisual {
     private map: L.Map;
     private target: HTMLElement;
     private fallbackMessage: HTMLElement;
@@ -172,7 +172,7 @@ export class RouteMap implements IVisual {
 
         if (trips.length > 0) {
             const allCoords = trips.flatMap(t => [[t.originLat, t.originLon], [t.destLat, t.destLon]]);
-            this.map.fitBounds(L.latLngBounds(allCoords), { padding: [50, 50] });
+            this.map.fitBounds(L.latLngBounds(allCoords as L.LatLngExpression[]), { padding: [50, 50] });
         }
     }
 
