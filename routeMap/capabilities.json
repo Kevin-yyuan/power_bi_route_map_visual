@@ -1,0 +1,85 @@
+{
+    "dataRoles": [
+        {
+            "displayName": "Origin Latitude",
+            "name": "originLatitude",
+            "kind": "Measure"
+        },
+        {
+            "displayName": "Origin Longitude",
+            "name": "originLongitude",
+            "kind": "Measure"
+        },
+        {
+            "displayName": "Destination Latitude",
+            "name": "destinationLatitude",
+            "kind": "Measure"
+        },
+        {
+            "displayName": "Destination Longitude",
+            "name": "destinationLongitude",
+            "kind": "Measure"
+        },
+        {
+            "displayName": "Origin Location Name",
+            "name": "originLocationName",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Destination Location Name",
+            "name": "destinationLocationName",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Category",
+            "name": "category",
+            "kind": "Grouping"
+        },
+        {
+            "displayName": "Trip Count",
+            "name": "tripCount",
+            "kind": "Measure"
+        }
+    ],
+    "dataViewMappings": [
+        {
+            "conditions": [
+                {
+                    "originLatitude": { "max": 1 }, "originLongitude": { "max": 1 },
+                    "destinationLatitude": { "max": 1 }, "destinationLongitude": { "max": 1 },
+                    "tripCount": { "max": 1 }
+                }
+            ],
+            "categorical": {
+                "categories": {
+                    "for": { "in": "category" }
+                },
+                "values": {
+                    "select": [
+                        { "bind": { "to": "originLatitude" } },
+                        { "bind": { "to": "originLongitude" } },
+                        { "bind": { "to": "destinationLatitude" } },
+                        { "bind": { "to": "destinationLongitude" } },
+                        { "bind": { "to": "originLocationName" } },
+                        { "bind": { "to": "destinationLocationName" } },
+                        { "bind": { "to": "tripCount" } }
+                    ]
+                }
+            }
+        }
+    ],
+    "objects": {
+        "general": {
+            "displayName": "General",
+            "properties": {
+                "formatString": {
+                    "type": {
+                        "formatting": {
+                            "formatString": true
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
