@@ -1,0 +1,201 @@
+originLatitude,originLongitude,destinationLatitude,destinationLongitude,originLocationName,destinationLocationName,category,tripID
+29.7604,-95.3698,41.8781,-87.6298,Houston,Chicago,Family,1
+47.6062,-122.3321,29.7604,-95.3698,Seattle,Houston,Family,2
+29.7604,-95.3698,43.6532,-79.3832,Houston,Toronto,Leisure,3
+19.4326,-99.1332,47.6062,-122.3321,Mexico City,Seattle,Business,4
+49.2827,-123.1207,40.7128,-74.006,Vancouver,New York,Family,5
+45.5017,-73.5673,49.2827,-123.1207,Montreal,Vancouver,Other,6
+29.7604,-95.3698,43.6532,-79.3832,Houston,Toronto,Business,7
+49.2827,-123.1207,41.8781,-87.6298,Vancouver,Chicago,Business,8
+45.5017,-73.5673,40.7128,-74.006,Montreal,New York,Business,9
+25.7617,-80.1918,29.7604,-95.3698,Miami,Houston,Leisure,10
+41.8781,-87.6298,19.4326,-99.1332,Chicago,Mexico City,Leisure,11
+34.0522,-118.2437,40.7128,-74.006,Los Angeles,New York,Other,12
+41.8781,-87.6298,25.7617,-80.1918,Chicago,Miami,Family,13
+43.6532,-79.3832,29.7604,-95.3698,Toronto,Houston,Other,14
+40.7128,-74.006,41.8781,-87.6298,New York,Chicago,Business,15
+45.5017,-73.5673,40.7128,-74.006,Montreal,New York,Business,16
+41.8781,-87.6298,45.5017,-73.5673,Chicago,Montreal,Other,17
+34.0522,-118.2437,45.5017,-73.5673,Los Angeles,Montreal,Family,18
+19.4326,-99.1332,41.8781,-87.6298,Mexico City,Chicago,Other,19
+25.7617,-80.1918,19.4326,-99.1332,Miami,Mexico City,Leisure,20
+41.8781,-87.6298,34.0522,-118.2437,Chicago,Los Angeles,Business,21
+41.8781,-87.6298,25.7617,-80.1918,Chicago,Miami,Business,22
+40.7128,-74.006,45.5017,-73.5673,New York,Montreal,Business,23
+41.8781,-87.6298,25.7617,-80.1918,Chicago,Miami,Leisure,24
+29.7604,-95.3698,49.2827,-123.1207,Houston,Vancouver,Family,25
+19.4326,-99.1332,49.2827,-123.1207,Mexico City,Vancouver,Business,26
+45.5017,-73.5673,40.7128,-74.006,Montreal,New York,Family,27
+45.5017,-73.5673,19.4326,-99.1332,Montreal,Mexico City,Business,28
+45.5017,-73.5673,47.6062,-122.3321,Montreal,Seattle,Leisure,29
+34.0522,-118.2437,47.6062,-122.3321,Los Angeles,Seattle,Family,30
+41.8781,-87.6298,47.6062,-122.3321,Chicago,Seattle,Business,31
+34.0522,-118.2437,29.7604,-95.3698,Los Angeles,Houston,Family,32
+43.6532,-79.3832,25.7617,-80.1918,Toronto,Miami,Family,33
+40.7128,-74.006,47.6062,-122.3321,New York,Seattle,Family,34
+29.7604,-95.3698,45.5017,-73.5673,Houston,Montreal,Leisure,35
+19.4326,-99.1332,41.8781,-87.6298,Mexico City,Chicago,Family,36
+43.6532,-79.3832,47.6062,-122.3321,Toronto,Seattle,Family,37
+34.0522,-118.2437,40.7128,-74.006,Los Angeles,New York,Other,38
+19.4326,-99.1332,41.8781,-87.6298,Mexico City,Chicago,Other,39
+19.4326,-99.1332,41.8781,-87.6298,Mexico City,Chicago,Family,40
+49.2827,-123.1207,45.5017,-73.5673,Vancouver,Montreal,Family,41
+47.6062,-122.3321,41.8781,-87.6298,Seattle,Chicago,Business,42
+25.7617,-80.1918,43.6532,-79.3832,Miami,Toronto,Business,43
+40.7128,-74.006,25.7617,-80.1918,New York,Miami,Business,44
+41.8781,-87.6298,43.6532,-79.3832,Chicago,Toronto,Family,45
+34.0522,-118.2437,29.7604,-95.3698,Los Angeles,Houston,Leisure,46
+45.5017,-73.5673,49.2827,-123.1207,Montreal,Vancouver,Family,47
+47.6062,-122.3321,34.0522,-118.2437,Seattle,Los Angeles,Other,48
+34.0522,-118.2437,49.2827,-123.1207,Los Angeles,Vancouver,Business,49
+43.6532,-79.3832,19.4326,-99.1332,Toronto,Mexico City,Leisure,50
+41.8781,-87.6298,47.6062,-122.3321,Chicago,Seattle,Leisure,51
+34.0522,-118.2437,25.7617,-80.1918,Los Angeles,Miami,Leisure,52
+29.7604,-95.3698,34.0522,-118.2437,Houston,Los Angeles,Business,53
+19.4326,-99.1332,40.7128,-74.006,Mexico City,New York,Leisure,54
+49.2827,-123.1207,45.5017,-73.5673,Vancouver,Montreal,Business,55
+40.7128,-74.006,34.0522,-118.2437,New York,Los Angeles,Other,56
+45.5017,-73.5673,19.4326,-99.1332,Montreal,Mexico City,Business,57
+40.7128,-74.006,25.7617,-80.1918,New York,Miami,Leisure,58
+45.5017,-73.5673,25.7617,-80.1918,Montreal,Miami,Family,59
+29.7604,-95.3698,40.7128,-74.006,Houston,New York,Business,60
+43.6532,-79.3832,47.6062,-122.3321,Toronto,Seattle,Business,61
+41.8781,-87.6298,29.7604,-95.3698,Chicago,Houston,Business,62
+40.7128,-74.006,29.7604,-95.3698,New York,Houston,Business,63
+49.2827,-123.1207,43.6532,-79.3832,Vancouver,Toronto,Business,64
+49.2827,-123.1207,25.7617,-80.1918,Vancouver,Miami,Other,65
+49.2827,-123.1207,34.0522,-118.2437,Vancouver,Los Angeles,Family,66
+25.7617,-80.1918,40.7128,-74.006,Miami,New York,Other,67
+25.7617,-80.1918,19.4326,-99.1332,Miami,Mexico City,Family,68
+29.7604,-95.3698,41.8781,-87.6298,Houston,Chicago,Leisure,69
+25.7617,-80.1918,49.2827,-123.1207,Miami,Vancouver,Business,70
+49.2827,-123.1207,45.5017,-73.5673,Vancouver,Montreal,Family,71
+19.4326,-99.1332,43.6532,-79.3832,Mexico City,Toronto,Other,72
+40.7128,-74.006,25.7617,-80.1918,New York,Miami,Family,73
+40.7128,-74.006,25.7617,-80.1918,New York,Miami,Leisure,74
+47.6062,-122.3321,29.7604,-95.3698,Seattle,Houston,Other,75
+29.7604,-95.3698,25.7617,-80.1918,Houston,Miami,Family,76
+41.8781,-87.6298,43.6532,-79.3832,Chicago,Toronto,Business,77
+40.7128,-74.006,43.6532,-79.3832,New York,Toronto,Other,78
+25.7617,-80.1918,47.6062,-122.3321,Miami,Seattle,Family,79
+49.2827,-123.1207,29.7604,-95.3698,Vancouver,Houston,Other,80
+47.6062,-122.3321,19.4326,-99.1332,Seattle,Mexico City,Business,81
+40.7128,-74.006,29.7604,-95.3698,New York,Houston,Other,82
+47.6062,-122.3321,19.4326,-99.1332,Seattle,Mexico City,Other,83
+34.0522,-118.2437,40.7128,-74.006,Los Angeles,New York,Business,84
+34.0522,-118.2437,47.6062,-122.3321,Los Angeles,Seattle,Business,85
+49.2827,-123.1207,40.7128,-74.006,Vancouver,New York,Leisure,86
+47.6062,-122.3321,40.7128,-74.006,Seattle,New York,Business,87
+41.8781,-87.6298,47.6062,-122.3321,Chicago,Seattle,Leisure,88
+41.8781,-87.6298,49.2827,-123.1207,Chicago,Vancouver,Other,89
+45.5017,-73.5673,47.6062,-122.3321,Montreal,Seattle,Leisure,90
+29.7604,-95.3698,43.6532,-79.3832,Houston,Toronto,Family,91
+45.5017,-73.5673,47.6062,-122.3321,Montreal,Seattle,Leisure,92
+47.6062,-122.3321,41.8781,-87.6298,Seattle,Chicago,Other,93
+34.0522,-118.2437,45.5017,-73.5673,Los Angeles,Montreal,Business,94
+43.6532,-79.3832,47.6062,-122.3321,Toronto,Seattle,Leisure,95
+47.6062,-122.3321,29.7604,-95.3698,Seattle,Houston,Other,96
+49.2827,-123.1207,41.8781,-87.6298,Vancouver,Chicago,Business,97
+29.7604,-95.3698,40.7128,-74.006,Houston,New York,Leisure,98
+43.6532,-79.3832,45.5017,-73.5673,Toronto,Montreal,Leisure,99
+43.6532,-79.3832,19.4326,-99.1332,Toronto,Mexico City,Business,100
+45.5017,-73.5673,49.2827,-123.1207,Montreal,Vancouver,Leisure,101
+43.6532,-79.3832,40.7128,-74.006,Toronto,New York,Other,102
+19.4326,-99.1332,47.6062,-122.3321,Mexico City,Seattle,Leisure,103
+34.0522,-118.2437,41.8781,-87.6298,Los Angeles,Chicago,Family,104
+43.6532,-79.3832,34.0522,-118.2437,Toronto,Los Angeles,Family,105
+47.6062,-122.3321,34.0522,-118.2437,Seattle,Los Angeles,Other,106
+41.8781,-87.6298,29.7604,-95.3698,Chicago,Houston,Other,107
+29.7604,-95.3698,25.7617,-80.1918,Houston,Miami,Leisure,108
+29.7604,-95.3698,47.6062,-122.3321,Houston,Seattle,Family,109
+25.7617,-80.1918,19.4326,-99.1332,Miami,Mexico City,Leisure,110
+49.2827,-123.1207,47.6062,-122.3321,Vancouver,Seattle,Other,111
+47.6062,-122.3321,19.4326,-99.1332,Seattle,Mexico City,Other,112
+49.2827,-123.1207,40.7128,-74.006,Vancouver,New York,Business,113
+34.0522,-118.2437,43.6532,-79.3832,Los Angeles,Toronto,Other,114
+25.7617,-80.1918,34.0522,-118.2437,Miami,Los Angeles,Business,115
+47.6062,-122.3321,49.2827,-123.1207,Seattle,Vancouver,Other,116
+29.7604,-95.3698,41.8781,-87.6298,Houston,Chicago,Leisure,117
+45.5017,-73.5673,41.8781,-87.6298,Montreal,Chicago,Business,118
+43.6532,-79.3832,25.7617,-80.1918,Toronto,Miami,Family,119
+40.7128,-74.006,19.4326,-99.1332,New York,Mexico City,Leisure,120
+19.4326,-99.1332,49.2827,-123.1207,Mexico City,Vancouver,Other,121
+45.5017,-73.5673,34.0522,-118.2437,Montreal,Los Angeles,Business,122
+41.8781,-87.6298,45.5017,-73.5673,Chicago,Montreal,Other,123
+41.8781,-87.6298,19.4326,-99.1332,Chicago,Mexico City,Family,124
+41.8781,-87.6298,34.0522,-118.2437,Chicago,Los Angeles,Business,125
+40.7128,-74.006,19.4326,-99.1332,New York,Mexico City,Other,126
+41.8781,-87.6298,40.7128,-74.006,Chicago,New York,Family,127
+34.0522,-118.2437,49.2827,-123.1207,Los Angeles,Vancouver,Family,128
+49.2827,-123.1207,45.5017,-73.5673,Vancouver,Montreal,Other,129
+49.2827,-123.1207,47.6062,-122.3321,Vancouver,Seattle,Leisure,130
+45.5017,-73.5673,49.2827,-123.1207,Montreal,Vancouver,Other,131
+45.5017,-73.5673,40.7128,-74.006,Montreal,New York,Leisure,132
+40.7128,-74.006,45.5017,-73.5673,New York,Montreal,Family,133
+43.6532,-79.3832,29.7604,-95.3698,Toronto,Houston,Family,134
+40.7128,-74.006,43.6532,-79.3832,New York,Toronto,Business,135
+34.0522,-118.2437,47.6062,-122.3321,Los Angeles,Seattle,Leisure,136
+45.5017,-73.5673,29.7604,-95.3698,Montreal,Houston,Family,137
+49.2827,-123.1207,19.4326,-99.1332,Vancouver,Mexico City,Leisure,138
+49.2827,-123.1207,40.7128,-74.006,Vancouver,New York,Other,139
+41.8781,-87.6298,25.7617,-80.1918,Chicago,Miami,Business,140
+25.7617,-80.1918,34.0522,-118.2437,Miami,Los Angeles,Other,141
+40.7128,-74.006,19.4326,-99.1332,New York,Mexico City,Leisure,142
+47.6062,-122.3321,45.5017,-73.5673,Seattle,Montreal,Leisure,143
+47.6062,-122.3321,34.0522,-118.2437,Seattle,Los Angeles,Family,144
+41.8781,-87.6298,45.5017,-73.5673,Chicago,Montreal,Leisure,145
+40.7128,-74.006,34.0522,-118.2437,New York,Los Angeles,Other,146
+19.4326,-99.1332,41.8781,-87.6298,Mexico City,Chicago,Family,147
+41.8781,-87.6298,29.7604,-95.3698,Chicago,Houston,Business,148
+41.8781,-87.6298,45.5017,-73.5673,Chicago,Montreal,Leisure,149
+41.8781,-87.6298,29.7604,-95.3698,Chicago,Houston,Business,150
+43.6532,-79.3832,29.7604,-95.3698,Toronto,Houston,Family,151
+25.7617,-80.1918,47.6062,-122.3321,Miami,Seattle,Family,152
+47.6062,-122.3321,45.5017,-73.5673,Seattle,Montreal,Business,153
+41.8781,-87.6298,34.0522,-118.2437,Chicago,Los Angeles,Business,154
+47.6062,-122.3321,34.0522,-118.2437,Seattle,Los Angeles,Family,155
+47.6062,-122.3321,41.8781,-87.6298,Seattle,Chicago,Family,156
+45.5017,-73.5673,47.6062,-122.3321,Montreal,Seattle,Business,157
+25.7617,-80.1918,45.5017,-73.5673,Miami,Montreal,Leisure,158
+47.6062,-122.3321,19.4326,-99.1332,Seattle,Mexico City,Business,159
+45.5017,-73.5673,41.8781,-87.6298,Montreal,Chicago,Other,160
+40.7128,-74.006,29.7604,-95.3698,New York,Houston,Other,161
+49.2827,-123.1207,34.0522,-118.2437,Vancouver,Los Angeles,Leisure,162
+45.5017,-73.5673,49.2827,-123.1207,Montreal,Vancouver,Family,163
+47.6062,-122.3321,49.2827,-123.1207,Seattle,Vancouver,Other,164
+49.2827,-123.1207,34.0522,-118.2437,Vancouver,Los Angeles,Leisure,165
+43.6532,-79.3832,45.5017,-73.5673,Toronto,Montreal,Business,166
+34.0522,-118.2437,41.8781,-87.6298,Los Angeles,Chicago,Business,167
+45.5017,-73.5673,40.7128,-74.006,Montreal,New York,Family,168
+41.8781,-87.6298,25.7617,-80.1918,Chicago,Miami,Business,169
+41.8781,-87.6298,47.6062,-122.3321,Chicago,Seattle,Leisure,170
+19.4326,-99.1332,29.7604,-95.3698,Mexico City,Houston,Family,171
+49.2827,-123.1207,47.6062,-122.3321,Vancouver,Seattle,Family,172
+49.2827,-123.1207,47.6062,-122.3321,Vancouver,Seattle,Family,173
+43.6532,-79.3832,45.5017,-73.5673,Toronto,Montreal,Family,174
+41.8781,-87.6298,43.6532,-79.3832,Chicago,Toronto,Family,175
+41.8781,-87.6298,25.7617,-80.1918,Chicago,Miami,Other,176
+47.6062,-122.3321,25.7617,-80.1918,Seattle,Miami,Business,177
+43.6532,-79.3832,25.7617,-80.1918,Toronto,Miami,Other,178
+34.0522,-118.2437,29.7604,-95.3698,Los Angeles,Houston,Leisure,179
+40.7128,-74.006,49.2827,-123.1207,New York,Vancouver,Business,180
+29.7604,-95.3698,25.7617,-80.1918,Houston,Miami,Other,181
+25.7617,-80.1918,40.7128,-74.006,Miami,New York,Family,182
+43.6532,-79.3832,45.5017,-73.5673,Toronto,Montreal,Business,183
+40.7128,-74.006,47.6062,-122.3321,New York,Seattle,Business,184
+43.6532,-79.3832,40.7128,-74.006,Toronto,New York,Business,185
+40.7128,-74.006,45.5017,-73.5673,New York,Montreal,Family,186
+41.8781,-87.6298,45.5017,-73.5673,Chicago,Montreal,Family,187
+40.7128,-74.006,49.2827,-123.1207,New York,Vancouver,Other,188
+34.0522,-118.2437,40.7128,-74.006,Los Angeles,New York,Family,189
+41.8781,-87.6298,34.0522,-118.2437,Chicago,Los Angeles,Other,190
+43.6532,-79.3832,47.6062,-122.3321,Toronto,Seattle,Family,191
+49.2827,-123.1207,47.6062,-122.3321,Vancouver,Seattle,Family,192
+49.2827,-123.1207,25.7617,-80.1918,Vancouver,Miami,Family,193
+29.7604,-95.3698,40.7128,-74.006,Houston,New York,Leisure,194
+49.2827,-123.1207,25.7617,-80.1918,Vancouver,Miami,Leisure,195
+47.6062,-122.3321,40.7128,-74.006,Seattle,New York,Leisure,196
+29.7604,-95.3698,43.6532,-79.3832,Houston,Toronto,Other,197
+40.7128,-74.006,43.6532,-79.3832,New York,Toronto,Business,198
+45.5017,-73.5673,34.0522,-118.2437,Montreal,Los Angeles,Other,199
+25.7617,-80.1918,49.2827,-123.1207,Miami,Vancouver,Leisure,200

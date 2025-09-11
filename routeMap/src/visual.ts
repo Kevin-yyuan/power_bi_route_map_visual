@@ -56,7 +56,7 @@ export class Visual implements IVisual {
         this.fallbackMessage.style.display = "none";
         this.target.appendChild(this.fallbackMessage);
 
-        this.map = L.map(mapContainer).setView([51.505, -0.09], 13);
+        this.map = L.map(mapContainer).setView([39.0997, -94.5786], 4); // Centered on Kansas
         L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
             attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
         }).addTo(this.map);
@@ -66,10 +66,12 @@ export class Visual implements IVisual {
 
     public update(options: VisualUpdateOptions) {
         this.tripLayer.clearLayers();
+        this.hideFallbackMessage();
 
         const dataView = options.dataViews && options.dataViews[0];
-        if (!dataView || !dataView.categorical || !dataView.categorical.values || dataView.categorical.values.length < 5) {
-            this.showFallbackMessage("Please add Latitude and Longitude data to the required fields to render the map.");
+
+        if (!dataView || !dataView.categorical || !dataView.categorical.values || dataView.categorical.values.length === 0) {
+            this.map.setView([39.0997, -94.5786], 4); // Centered on Kansas
             return;
         }
 
@@ -80,17 +82,15 @@ export class Visual implements IVisual {
         const originLonIndex = this.getColumnIndex(categorical.values, "originLongitude");
         const destLatIndex = this.getColumnIndex(categorical.values, "destinationLatitude");
         const destLonIndex = this.getColumnIndex(categorical.values, "destinationLongitude");
-        const tripCountIndex = this.getColumnIndex(categorical.values, "tripCount");
+        const tripIDIndex = this.getColumnIndex(categorical.values, "tripID");
         const originNameIndex = this.getColumnIndex(categorical.values, "originLocationName");
         const destNameIndex = this.getColumnIndex(categorical.values, "destinationLocationName");
         const categoryIndex = this.getColumnIndex(categorical.values, "category");
 
-        if (originLatIndex === -1 || originLonIndex === -1 || destLatIndex === -1 || destLonIndex === -1 || tripCountIndex === -1) {
-            this.showFallbackMessage("Please add all required data fields (Latitudes, Longitudes, Trip Count) to render the map.");
+        if (originLatIndex === -1 || originLonIndex === -1 || destLatIndex === -1 || destLonIndex === -1 || tripIDIndex === -1) {
+            this.showFallbackMessage("Please add all required data fields (Latitudes, Longitudes, Trip ID) to render the map.");
             return;
         }
-
-        this.hideFallbackMessage();
 
         const trips = [];
         const originTotals = new Map<string, { count: number, name: string }>();
@@ -103,24 +103,24 @@ export class Visual implements IVisual {
                 originLon: categorical.values[originLonIndex].values[i] as number,
                 destLat: categorical.values[destLatIndex].values[i] as number,
                 destLon: categorical.values[destLonIndex].values[i] as number,
-                tripCount: categorical.values[tripCountIndex].values[i] as number,
+                tripID: categorical.values[tripIDIndex].values[i] as number,
                 originName: originNameIndex > -1 ? categorical.values[originNameIndex].values[i] as string : "N/A",
                 destName: destNameIndex > -1 ? categorical.values[destNameIndex].values[i] as string : "N/A",
                 category: category ? category.values[i] as string : "Default"
             };
 
-            if (trip.originLat && trip.originLon && trip.destLat && trip.destLon && trip.tripCount) {
+            if (trip.originLat && trip.originLon && trip.destLat && trip.destLon && trip.tripID) {
                 trips.push(trip);
 
                 const originKey = `${trip.originLat},${trip.originLon}`;
                 const destKey = `${trip.destLat},${trip.destLon}`;
 
                 const currentOrigin = originTotals.get(originKey) || { count: 0, name: trip.originName };
-                currentOrigin.count += trip.tripCount;
+                currentOrigin.count += 1; // Each trip is 1
                 originTotals.set(originKey, currentOrigin);
 
                 const currentDest = destinationTotals.get(destKey) || { count: 0, name: trip.destName };
-                currentDest.count += trip.tripCount;
+                currentDest.count += 1; // Each trip is 1
                 destinationTotals.set(destKey, currentDest);
             }
         }
@@ -130,20 +130,19 @@ export class Visual implements IVisual {
             return;
         }
 
-        const tripCounts = trips.map(d => d.tripCount);
         const allAggregatedCounts = [...Array.from(originTotals.values()).map(v => v.count), ...Array.from(destinationTotals.values()).map(v => v.count)];
 
         const lineColorScale = d3.scaleOrdinal(d3.schemeCategory10);
-        const lineThicknessScale = d3.scaleLinear().domain(d3.extent(tripCounts)).range([2, 10]);
+        const lineThickness = 2; // Fixed line thickness
         const dotRadiusScale = d3.scaleSqrt().domain([0, d3.max(allAggregatedCounts)]).range([5, 25]);
 
         // Render Trip Lines
         trips.forEach(trip => {
             const line = L.polyline([[trip.originLat, trip.originLon], [trip.destLat, trip.destLon]], {
                 color: lineColorScale(trip.category),
-                weight: lineThicknessScale(trip.tripCount)
+                weight: lineThickness
             }).addTo(this.tripLayer);
-            line.bindTooltip(`<b>${trip.originName} to ${trip.destName}</b><br>Category: ${trip.category}<br>Trips: ${trip.tripCount}`);
+            line.bindTooltip(`<b>Trip ID: ${trip.tripID}</b><br>${trip.originName} to ${trip.destName}</b><br>Category: ${trip.category}`);
         });
 
         // Render Origin Dots

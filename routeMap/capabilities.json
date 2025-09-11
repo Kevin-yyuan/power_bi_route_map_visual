@@ -36,8 +36,8 @@
             "kind": "Grouping"
         },
         {
-            "displayName": "Trip Count",
-            "name": "tripCount",
+            "displayName": "Trip ID",
+            "name": "tripID",
             "kind": "Measure"
         }
     ],
@@ -47,7 +47,7 @@
                 {
                     "originLatitude": { "max": 1 }, "originLongitude": { "max": 1 },
                     "destinationLatitude": { "max": 1 }, "destinationLongitude": { "max": 1 },
-                    "tripCount": { "max": 1 }
+                    "tripID": { "max": 1 }
                 }
             ],
             "categorical": {
@@ -56,13 +56,45 @@
                 },
                 "values": {
                     "select": [
-                        { "bind": { "to": "originLatitude" } },
-                        { "bind": { "to": "originLongitude" } },
-                        { "bind": { "to": "destinationLatitude" } },
-                        { "bind": { "to": "destinationLongitude" } },
+                        {
+                            "bind": { "to": "originLatitude" },
+                            "expressions": {
+                                "source": {
+                                    "queryName": "originLatitude",
+                                    "summarize": "none"
+                                }
+                            }
+                        },
+                        {
+                            "bind": { "to": "originLongitude" },
+                            "expressions": {
+                                "source": {
+                                    "queryName": "originLongitude",
+                                    "summarize": "none"
+                                }
+                            }
+                        },
+                        {
+                            "bind": { "to": "destinationLatitude" },
+                            "expressions": {
+                                "source": {
+                                    "queryName": "destinationLatitude",
+                                    "summarize": "none"
+                                }
+                            }
+                        },
+                        {
+                            "bind": { "to": "destinationLongitude" },
+                            "expressions": {
+                                "source": {
+                                    "queryName": "destinationLongitude",
+                                    "summarize": "none"
+                                }
+                            }
+                        },
                         { "bind": { "to": "originLocationName" } },
                         { "bind": { "to": "destinationLocationName" } },
-                        { "bind": { "to": "tripCount" } }
+                        { "bind": { "to": "tripID" } }
                     ]
                 }
             }
