@@ -7,3 +7,6 @@ dist
 
 # macOS
 .DS_Store
+
+# Build stats
+webpack.statistics.*.html
